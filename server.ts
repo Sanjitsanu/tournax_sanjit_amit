@@ -1,8 +1,7 @@
 import path from 'node:path';
 import express, { type Request, type Response } from 'express';
-import { createServer as createViteServer } from 'vite';
 import dotenv from 'dotenv';
-import { createApiApp } from './api/_app.js';
+import { createApiApp } from './api/_app.ts';
 
 dotenv.config();
 
@@ -12,6 +11,7 @@ async function startServer() {
   const app = createApiApp();
 
   if (process.env.NODE_ENV !== 'production') {
+    const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: 'spa',
