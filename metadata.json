@@ -1,0 +1,6 @@
+{
+  "name": "TournaX — Free Fire Esports Tournament Platform",
+  "description": "PLAY. COMPETE. DOMINATE. Discover 50 Free Fire tournaments across 9 competitive categories with Headshot Only and Body + Head modes on TournaX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
