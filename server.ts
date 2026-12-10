@@ -2,7 +2,7 @@ import path from 'node:path';
 import express, { type Request, type Response } from 'express';
 import { createServer as createViteServer } from 'vite';
 import dotenv from 'dotenv';
-import { createApiApp } from './server/app.ts';
+import { createApiApp } from './api/_app.js';
 
 dotenv.config();
 

@@ -1,14 +1,15 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "npm run build",
+  "framework": "vite",
+  "buildCommand": "vite build",
   "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/api/(.*)",
+      "source": "/api/:path*",
       "destination": "/api/index"
     },
     {
-      "source": "/((?!assets/|src/assets/|api/).*)",
+      "source": "/((?!api/|assets/|src/assets/|[^?]+\\.[\\w]+$).*)",
       "destination": "/index.html"
     }
   ]
